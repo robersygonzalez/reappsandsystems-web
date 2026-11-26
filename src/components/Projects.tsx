@@ -1,4 +1,4 @@
-import { Gauge, Globe, Boxes, ScanLine, ExternalLink, FolderGit2 } from "lucide-react";
+import { Gauge, Globe, Boxes, ScanLine, Receipt, ExternalLink, FolderGit2 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
@@ -50,6 +50,15 @@ export function Projects() {
       description: t("projects.scanprofit.description"),
       tags: ["Chrome Extension (Manifest V3)", "NestJS Backend", "TypeScript"],
       codeHref: "https://github.com/robersygonzalez/scanprofit-suite",
+    },
+    {
+      key: "usledger",
+      icon: Receipt,
+      title: t("projects.usledger.title"),
+      description: t("projects.usledger.description"),
+      tags: ["React", "Vite", "TypeScript", "Tailwind CSS", "NestJS", "Prisma", "PostgreSQL (Neon)"],
+      demoHref: "https://us-ledger-pos-nhqr.vercel.app/",
+      codeHref: "https://github.com/robersygonzalez/us-ledger-pos",
     },
   ];
 

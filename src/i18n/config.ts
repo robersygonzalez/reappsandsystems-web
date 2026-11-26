@@ -140,6 +140,11 @@ const resources = {
           description:
             "Herramienta SaaS de arbitraje para Amazon FBA con extensión de Chrome automatizada y backend en NestJS.",
         },
+        usledger: {
+          title: "US Ledger POS",
+          description:
+            "Sistema POS full-stack en monorepo: frontend React/Vite/TypeScript con paquete compartido (@us-ledger-pos/shared) y Tailwind CSS, conectado a un backend NestJS con Prisma y PostgreSQL (Neon), desplegado en Vercel y Render.",
+        },
       },
       contact: {
         badge: "Contacto",
@@ -309,6 +314,11 @@ const resources = {
           title: "ScanProfit Suite",
           description:
             "SaaS arbitrage tool for Amazon FBA with an automated Chrome extension and a NestJS backend.",
+        },
+        usledger: {
+          title: "US Ledger POS",
+          description:
+            "Full-stack POS system in a monorepo: React/Vite/TypeScript frontend with a shared package (@us-ledger-pos/shared) and Tailwind CSS, connected to a NestJS backend with Prisma and PostgreSQL (Neon), deployed on Vercel and Render.",
         },
       },
       contact: {
